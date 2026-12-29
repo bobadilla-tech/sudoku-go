@@ -2,7 +2,7 @@
 
 Single-package Go library (`github.com/bobadilla-tech/sudoku-go`, package `sudoku`) for generating and validating Sudoku puzzles. Two source files total: `sudoku.go` (implementation) and `sudoku_test.go` (tests). No CLI, no subpackages, no external service code — this repo IS the library.
 
-It's consumed by the Sudoku API on requiems.xyz (a separate repo/service) — treat the public API (`Generate`, `Validate`, `Difficulty`, `Grid`, `Puzzle`) as a versioned contract; breaking changes affect that consumer.
+It's consumed by the Sudoku API on requiemsapi.com (a separate repo/service) — treat the public API (`Generate`, `Validate`, `Difficulty`, `Grid`, `Puzzle`) as a versioned contract; breaking changes affect that consumer.
 
 ## Commands
 

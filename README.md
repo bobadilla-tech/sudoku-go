@@ -59,8 +59,8 @@ planned as a future improvement.
 
 ## Used in production
 
-This library powers the [Sudoku API](https://requiems.xyz/apis/sudoku) on
-[Requiems API](https://requiems.xyz), serving generated puzzles and solutions
+This library powers the [Sudoku API](https://requiemsapi.com/en/apis/sudoku) on
+[Requiems API](https://requiemsapi.com), serving generated puzzles and solutions
 over HTTP.
 
 ## License
